@@ -1664,8 +1664,9 @@ def safe_first_element(obj):
 
 def sanitize_sequence(data):
     """Converts dictview object to list"""
-    return (list(data) if isinstance(data, collections.abc.MappingView)
-            else data)
+    if isinstance(data, (collections.abc.KeysView, collections.abc.ValuesView, collections.abc.ItemsView)):
+        return list(data)
+    return data
 
 
 def normalize_kwargs(kw, alias_mapping=None, required=(), forbidden=(),
