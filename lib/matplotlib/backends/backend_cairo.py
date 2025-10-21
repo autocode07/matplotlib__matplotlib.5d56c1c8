@@ -415,7 +415,7 @@ class GraphicsContextCairo(GraphicsContextBase):
         self.ctx.set_line_width(self.renderer.points_to_pixels(w))
 
 
-class FigureCanvasCairo(FigureCanvasBase):
+class FigureCanvasCairo():
     supports_blit = False
 
     def print_png(self, fobj, *args, **kwargs):

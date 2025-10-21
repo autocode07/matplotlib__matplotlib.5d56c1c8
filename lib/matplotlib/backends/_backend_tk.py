@@ -374,7 +374,8 @@ class FigureCanvasTk(FigureCanvasBase):
             self, x, y, num, dblclick=dblclick, guiEvent=event)
 
     def button_dblclick_event(self, event):
-        self.button_press_event(event, dblclick=True)
+        """TODO: Implement this function"""
+        pass
 
     def button_release_event(self, event):
         x = event.x

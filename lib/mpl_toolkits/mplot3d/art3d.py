@@ -631,8 +631,8 @@ class Poly3DCollection(PolyCollection):
 
     def set_sort_zpos(self, val):
         """Set the position to use for z-sorting."""
-        self._sort_zpos = val
-        self.stale = True
+        """TODO: Implement this function"""
+        pass
 
     def do_3d_projection(self, renderer):
         """

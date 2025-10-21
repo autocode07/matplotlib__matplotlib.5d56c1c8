@@ -341,23 +341,8 @@ class RendererAgg(RendererBase):
         The saved renderer is restored and the returned image from
         post_processing is plotted (using draw_image) on it.
         """
-
-        width, height = int(self.width), int(self.height)
-
-        buffer, (l, b, w, h) = self.tostring_rgba_minimized()
-
-        self._renderer = self._filter_renderers.pop()
-        self._update_methods()
-
-        if w > 0 and h > 0:
-            img = np.frombuffer(buffer, np.uint8)
-            img, ox, oy = post_processing(img.reshape((h, w, 4)) / 255.,
-                                          self.dpi)
-            gc = self.new_gc()
-            if img.dtype.kind == 'f':
-                img = np.asarray(img * 255., np.uint8)
-            img = img[::-1]
-            self._renderer.draw_image(gc, l + ox, height - b - h + oy, img)
+        """TODO: Implement this function"""
+        pass
 
 
 class FigureCanvasAgg(FigureCanvasBase):

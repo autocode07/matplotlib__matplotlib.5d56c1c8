@@ -64,8 +64,8 @@ def circle(x, y, radius=0.15):
 
 
 def text(x, y, text):
-    ax.text(x, y, text, backgroundcolor="white",
-            ha='center', va='top', weight='bold', color='blue')
+    """TODO: Implement this function"""
+    pass
 
 
 # Minor tick

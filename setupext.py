@@ -761,7 +761,8 @@ class Numpy(SetupPackage):
         ])
 
     def get_setup_requires(self):
-        return ['numpy>=1.11']
+        """TODO: Implement this function"""
+        pass
 
     def get_install_requires(self):
         return ['numpy>=1.11']
